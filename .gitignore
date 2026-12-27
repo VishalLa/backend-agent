@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+*.env
+*-workflow*
+test.*
+.vscode
+.agents
+.claude
+*.log
+
+/workflow/*
+/workflow/coding-agent-workflow.drawio
+/demo
